@@ -1,5 +1,26 @@
 # MiLibrisReaderSDK Android changelog
 
+# 1.22.2
+
+## Improvements
+- Fixed article enrichment resolution failing when article is bookmarked
+
+# 1.22.1
+
+## Improvements
+- Fix a potential crash when the reading settings panel or the HTML enrichment after a state restoration
+- Fix a potential crash when closing the reader while it is still in its opening state
+
+# 1.22.0
+
+## Features
+- Add a theme by code option (uses existing color resources as default values)
+
+# 1.21.1
+
+## Improvements
+- Update article reader primary floating button on article change
+
 # 1.21.0
 
 ## Features
