@@ -45,7 +45,7 @@ repositories {
 }
 
 dependencies {
-    def miLibrisReader = "1.21.0"
+    def miLibrisReader = "1.22.2"
     api("com.milibris:one-reader:$miLibrisReader") {   //If you ever have conflict with the version used in our library add this line
         exclude group: "androidx.lifecycle"
     }
